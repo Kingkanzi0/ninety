@@ -1,5 +1,5 @@
 {
- "updated": 1797455270,
+ "updated": 1797487073,
  "matches": [
   {
    "id": "401875016",
@@ -34,9 +34,9 @@
    "kickoff": 1797620400,
    "probs": {
     "RESULT": {
-     "HOME": 0.544,
-     "DRAW": 0.233,
-     "AWAY": 0.222
+     "HOME": 0.539,
+     "DRAW": 0.238,
+     "AWAY": 0.223
     },
     "GOALS": {
      "OVER": 0.578,
@@ -159,8 +159,8 @@
      "AWAY": 0.265
     },
     "GOALS": {
-     "OVER": 0.594,
-     "UNDER": 0.406
+     "OVER": 0.589,
+     "UNDER": 0.411
     },
     "BTTS": {
      "YES": 0.52,
@@ -255,8 +255,8 @@
      "AWAY": 0.174
     },
     "GOALS": {
-     "OVER": 0.56,
-     "UNDER": 0.44
+     "OVER": 0.551,
+     "UNDER": 0.449
     },
     "BTTS": {
      "YES": 0.52,
@@ -490,8 +490,8 @@
    "kickoff": 1797692400,
    "probs": {
     "RESULT": {
-     "HOME": 0.769,
-     "DRAW": 0.136,
+     "HOME": 0.759,
+     "DRAW": 0.146,
      "AWAY": 0.095
     },
     "GOALS": {
@@ -586,9 +586,9 @@
    "kickoff": 1797692400,
    "probs": {
     "RESULT": {
-     "HOME": 0.299,
+     "HOME": 0.309,
      "DRAW": 0.266,
-     "AWAY": 0.435
+     "AWAY": 0.425
     },
     "GOALS": {
      "OVER": 0.541,
@@ -682,9 +682,9 @@
    "kickoff": 1797694200,
    "probs": {
     "RESULT": {
-     "HOME": 0.246,
-     "DRAW": 0.236,
-     "AWAY": 0.518
+     "HOME": 0.233,
+     "DRAW": 0.233,
+     "AWAY": 0.535
     },
     "GOALS": {
      "OVER": 0.52,
@@ -730,9 +730,9 @@
    "kickoff": 1797701400,
    "probs": {
     "RESULT": {
-     "HOME": 0.5,
-     "DRAW": 0.245,
-     "AWAY": 0.255
+     "HOME": 0.519,
+     "DRAW": 0.241,
+     "AWAY": 0.241
     },
     "GOALS": {
      "OVER": 0.578,
@@ -759,8 +759,8 @@
      "AWAY": 0.423
     },
     "GOALS": {
-     "OVER": 0.547,
-     "UNDER": 0.453
+     "OVER": 0.537,
+     "UNDER": 0.463
     },
     "BTTS": {
      "YES": 0.52,
@@ -975,8 +975,8 @@
      "AWAY": 0.296
     },
     "GOALS": {
-     "OVER": 0.485,
-     "UNDER": 0.515
+     "OVER": 0.49,
+     "UNDER": 0.51
     },
     "BTTS": {
      "YES": 0.52,
@@ -1474,9 +1474,9 @@
    "kickoff": 1797795900,
    "probs": {
     "RESULT": {
-     "HOME": 0.353,
-     "DRAW": 0.248,
-     "AWAY": 0.399
+     "HOME": 0.373,
+     "DRAW": 0.247,
+     "AWAY": 0.38
     },
     "GOALS": {
      "OVER": 0.52,
@@ -2129,6 +2129,102 @@
     "GOALS": {
      "OVER": 0.52,
      "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401878736",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "comp": "Premier League",
+   "league": "eng.1",
+   "kickoff": 1798380000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.222,
+     "DRAW": 0.227,
+     "AWAY": 0.551
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401885351",
+   "home": "Santa Clara",
+   "away": "Estrela",
+   "comp": "Primeira Liga",
+   "league": "por.1",
+   "kickoff": 1798385400,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.45,
+     "DRAW": 0.27,
+     "AWAY": 0.28
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "default"
+   }
+  },
+  {
+   "id": "401879195",
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "comp": "Premier League",
+   "league": "eng.1",
+   "kickoff": 1798389000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.443,
+     "DRAW": 0.266,
+     "AWAY": 0.291
+    },
+    "GOALS": {
+     "OVER": 0.525,
+     "UNDER": 0.475
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401878735",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "comp": "Premier League",
+   "league": "eng.1",
+   "kickoff": 1798398000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.144,
+     "DRAW": 0.199,
+     "AWAY": 0.657
+    },
+    "GOALS": {
+     "OVER": 0.597,
+     "UNDER": 0.403
     },
     "BTTS": {
      "YES": 0.52,
