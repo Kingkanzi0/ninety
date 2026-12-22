@@ -1,54 +1,6 @@
 {
- "updated": 1797948616,
+ "updated": 1797981128,
  "matches": [
-  {
-   "id": "401885363",
-   "home": "Braga",
-   "away": "Acad\u00e9mico de Viseu",
-   "comp": "Primeira Liga",
-   "league": "por.1",
-   "kickoff": 1797965100,
-   "probs": {
-    "RESULT": {
-     "HOME": 0.649,
-     "DRAW": 0.205,
-     "AWAY": 0.145
-    },
-    "GOALS": {
-     "OVER": 0.583,
-     "UNDER": 0.417
-    },
-    "BTTS": {
-     "YES": 0.52,
-     "NO": 0.48
-    },
-    "source": "feed"
-   }
-  },
-  {
-   "id": "401885358",
-   "home": "Sporting CP",
-   "away": "Estoril",
-   "comp": "Primeira Liga",
-   "league": "por.1",
-   "kickoff": 1797972300,
-   "probs": {
-    "RESULT": {
-     "HOME": 0.802,
-     "DRAW": 0.126,
-     "AWAY": 0.072
-    },
-    "GOALS": {
-     "OVER": 0.52,
-     "UNDER": 0.48
-    },
-    "BTTS": {
-     "YES": 0.52,
-     "NO": 0.48
-    },
-    "source": "feed"
-   }
-  },
   {
    "id": "401878737",
    "home": "Aston Villa",
@@ -111,8 +63,8 @@
      "AWAY": 0.437
     },
     "GOALS": {
-     "OVER": 0.515,
-     "UNDER": 0.485
+     "OVER": 0.51,
+     "UNDER": 0.49
     },
     "BTTS": {
      "YES": 0.52,
@@ -250,9 +202,9 @@
    "kickoff": 1798297200,
    "probs": {
     "RESULT": {
-     "HOME": 0.45,
+     "HOME": 0.461,
      "DRAW": 0.239,
-     "AWAY": 0.31
+     "AWAY": 0.3
     },
     "GOALS": {
      "OVER": 0.52,
@@ -538,9 +490,9 @@
    "kickoff": 1798385400,
    "probs": {
     "RESULT": {
-     "HOME": 0.463,
-     "DRAW": 0.28,
-     "AWAY": 0.257
+     "HOME": 0.453,
+     "DRAW": 0.281,
+     "AWAY": 0.265
     },
     "GOALS": {
      "OVER": 0.471,
@@ -634,19 +586,19 @@
    "kickoff": 1798483500,
    "probs": {
     "RESULT": {
-     "HOME": 0.45,
-     "DRAW": 0.27,
-     "AWAY": 0.28
+     "HOME": 0.453,
+     "DRAW": 0.286,
+     "AWAY": 0.262
     },
     "GOALS": {
-     "OVER": 0.52,
-     "UNDER": 0.48
+     "OVER": 0.458,
+     "UNDER": 0.542
     },
     "BTTS": {
      "YES": 0.52,
      "NO": 0.48
     },
-    "source": "default"
+    "source": "feed"
    }
   },
   {
@@ -658,9 +610,9 @@
    "kickoff": 1798490700,
    "probs": {
     "RESULT": {
-     "HOME": 0.45,
-     "DRAW": 0.27,
-     "AWAY": 0.28
+     "HOME": 0.844,
+     "DRAW": 0.102,
+     "AWAY": 0.054
     },
     "GOALS": {
      "OVER": 0.52,
@@ -670,7 +622,7 @@
      "YES": 0.52,
      "NO": 0.48
     },
-    "source": "default"
+    "source": "feed"
    }
   },
   {
@@ -1091,12 +1043,12 @@
    "probs": {
     "RESULT": {
      "HOME": 0.249,
-     "DRAW": 0.233,
-     "AWAY": 0.518
+     "DRAW": 0.236,
+     "AWAY": 0.515
     },
     "GOALS": {
-     "OVER": 0.594,
-     "UNDER": 0.406
+     "OVER": 0.592,
+     "UNDER": 0.408
     },
     "BTTS": {
      "YES": 0.52,
@@ -1114,13 +1066,13 @@
    "kickoff": 1798659000,
    "probs": {
     "RESULT": {
-     "HOME": 0.271,
-     "DRAW": 0.25,
-     "AWAY": 0.479
+     "HOME": 0.269,
+     "DRAW": 0.248,
+     "AWAY": 0.483
     },
     "GOALS": {
-     "OVER": 0.567,
-     "UNDER": 0.433
+     "OVER": 0.563,
+     "UNDER": 0.437
     },
     "BTTS": {
      "YES": 0.52,
@@ -1143,8 +1095,8 @@
      "AWAY": 0.592
     },
     "GOALS": {
-     "OVER": 0.535,
-     "UNDER": 0.465
+     "OVER": 0.531,
+     "UNDER": 0.469
     },
     "BTTS": {
      "YES": 0.52,
@@ -1162,13 +1114,13 @@
    "kickoff": 1798659000,
    "probs": {
     "RESULT": {
-     "HOME": 0.58,
-     "DRAW": 0.233,
-     "AWAY": 0.186
+     "HOME": 0.581,
+     "DRAW": 0.23,
+     "AWAY": 0.189
     },
     "GOALS": {
-     "OVER": 0.535,
-     "UNDER": 0.465
+     "OVER": 0.551,
+     "UNDER": 0.449
     },
     "BTTS": {
      "YES": 0.52,
@@ -1186,13 +1138,13 @@
    "kickoff": 1798659000,
    "probs": {
     "RESULT": {
-     "HOME": 0.447,
-     "DRAW": 0.264,
-     "AWAY": 0.289
+     "HOME": 0.451,
+     "DRAW": 0.263,
+     "AWAY": 0.287
     },
     "GOALS": {
-     "OVER": 0.535,
-     "UNDER": 0.465
+     "OVER": 0.531,
+     "UNDER": 0.469
     },
     "BTTS": {
      "YES": 0.52,
@@ -1210,9 +1162,9 @@
    "kickoff": 1798661700,
    "probs": {
     "RESULT": {
-     "HOME": 0.354,
-     "DRAW": 0.238,
-     "AWAY": 0.408
+     "HOME": 0.355,
+     "DRAW": 0.235,
+     "AWAY": 0.409
     },
     "GOALS": {
      "OVER": 0.52,
@@ -1234,13 +1186,13 @@
    "kickoff": 1798661700,
    "probs": {
     "RESULT": {
-     "HOME": 0.217,
-     "DRAW": 0.222,
+     "HOME": 0.215,
+     "DRAW": 0.225,
      "AWAY": 0.56
     },
     "GOALS": {
-     "OVER": 0.52,
-     "UNDER": 0.48
+     "OVER": 0.602,
+     "UNDER": 0.398
     },
     "BTTS": {
      "YES": 0.52,
