@@ -1,5 +1,5 @@
 {
- "updated": 1797981128,
+ "updated": 1798006036,
  "matches": [
   {
    "id": "401878737",
@@ -34,9 +34,9 @@
    "kickoff": 1798288200,
    "probs": {
     "RESULT": {
-     "HOME": 0.43,
-     "DRAW": 0.259,
-     "AWAY": 0.31
+     "HOME": 0.418,
+     "DRAW": 0.258,
+     "AWAY": 0.324
     },
     "GOALS": {
      "OVER": 0.575,
@@ -298,13 +298,13 @@
    "kickoff": 1798297200,
    "probs": {
     "RESULT": {
-     "HOME": 0.392,
-     "DRAW": 0.277,
-     "AWAY": 0.33
+     "HOME": 0.387,
+     "DRAW": 0.287,
+     "AWAY": 0.327
     },
     "GOALS": {
-     "OVER": 0.485,
-     "UNDER": 0.515
+     "OVER": 0.48,
+     "UNDER": 0.52
     },
     "BTTS": {
      "YES": 0.52,
@@ -490,9 +490,9 @@
    "kickoff": 1798385400,
    "probs": {
     "RESULT": {
-     "HOME": 0.453,
-     "DRAW": 0.281,
-     "AWAY": 0.265
+     "HOME": 0.465,
+     "DRAW": 0.277,
+     "AWAY": 0.258
     },
     "GOALS": {
      "OVER": 0.471,
@@ -711,8 +711,8 @@
      "AWAY": 0.358
     },
     "GOALS": {
-     "OVER": 0.551,
-     "UNDER": 0.449
+     "OVER": 0.545,
+     "UNDER": 0.455
     },
     "BTTS": {
      "YES": 0.52,
@@ -1520,6 +1520,534 @@
    "comp": "Premier League",
    "league": "eng.1",
    "kickoff": 1798833600,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.45,
+     "DRAW": 0.27,
+     "AWAY": 0.28
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "default"
+   }
+  },
+  {
+   "id": "401875057",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "comp": "Serie A",
+   "league": "ita.1",
+   "kickoff": 1798889400,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.341,
+     "DRAW": 0.317,
+     "AWAY": 0.341
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401878728",
+   "home": "Brighton & Hove Albion",
+   "away": "Manchester United",
+   "comp": "Premier League",
+   "league": "eng.1",
+   "kickoff": 1798893000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.45,
+     "DRAW": 0.27,
+     "AWAY": 0.28
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "default"
+   }
+  },
+  {
+   "id": "401882750",
+   "home": "Rayo Vallecano",
+   "away": "Atl\u00e9tico Madrid",
+   "comp": "LaLiga",
+   "league": "esp.1",
+   "kickoff": 1798894800,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.218,
+     "DRAW": 0.243,
+     "AWAY": 0.539
+    },
+    "GOALS": {
+     "OVER": 0.545,
+     "UNDER": 0.455
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401875014",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "comp": "Serie A",
+   "league": "ita.1",
+   "kickoff": 1798898400,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.293,
+     "DRAW": 0.252,
+     "AWAY": 0.454
+    },
+    "GOALS": {
+     "OVER": 0.586,
+     "UNDER": 0.414
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401875042",
+   "home": "Torino",
+   "away": "Venezia",
+   "comp": "Serie A",
+   "league": "ita.1",
+   "kickoff": 1798898400,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.411,
+     "DRAW": 0.292,
+     "AWAY": 0.297
+    },
+    "GOALS": {
+     "OVER": 0.475,
+     "UNDER": 0.525
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401879185",
+   "home": "Arsenal",
+   "away": "Ipswich Town",
+   "comp": "Premier League",
+   "league": "eng.1",
+   "kickoff": 1798902000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.45,
+     "DRAW": 0.27,
+     "AWAY": 0.28
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "default"
+   }
+  },
+  {
+   "id": "401879184",
+   "home": "Brentford",
+   "away": "Crystal Palace",
+   "comp": "Premier League",
+   "league": "eng.1",
+   "kickoff": 1798902000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.45,
+     "DRAW": 0.27,
+     "AWAY": 0.28
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "default"
+   }
+  },
+  {
+   "id": "401879181",
+   "home": "Liverpool",
+   "away": "Coventry City",
+   "comp": "Premier League",
+   "league": "eng.1",
+   "kickoff": 1798902000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.45,
+     "DRAW": 0.27,
+     "AWAY": 0.28
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "default"
+   }
+  },
+  {
+   "id": "401879179",
+   "home": "Nottingham Forest",
+   "away": "Fulham",
+   "comp": "Premier League",
+   "league": "eng.1",
+   "kickoff": 1798902000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.45,
+     "DRAW": 0.27,
+     "AWAY": 0.28
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "default"
+   }
+  },
+  {
+   "id": "401879178",
+   "home": "Sunderland",
+   "away": "Hull City",
+   "comp": "Premier League",
+   "league": "eng.1",
+   "kickoff": 1798902000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.45,
+     "DRAW": 0.27,
+     "AWAY": 0.28
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "default"
+   }
+  },
+  {
+   "id": "401882753",
+   "home": "Levante",
+   "away": "Valencia",
+   "comp": "LaLiga",
+   "league": "esp.1",
+   "kickoff": 1798902900,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.367,
+     "DRAW": 0.279,
+     "AWAY": 0.353
+    },
+    "GOALS": {
+     "OVER": 0.49,
+     "UNDER": 0.51
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401876367",
+   "home": "Brest",
+   "away": "Marseille",
+   "comp": "Ligue 1",
+   "league": "fra.1",
+   "kickoff": 1798905600,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.362,
+     "DRAW": 0.261,
+     "AWAY": 0.377
+    },
+    "GOALS": {
+     "OVER": 0.558,
+     "UNDER": 0.442
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401875076",
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "comp": "Serie A",
+   "league": "ita.1",
+   "kickoff": 1798909200,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.683,
+     "DRAW": 0.166,
+     "AWAY": 0.152
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401878729",
+   "home": "AFC Bournemouth",
+   "away": "Aston Villa",
+   "comp": "Premier League",
+   "league": "eng.1",
+   "kickoff": 1798911000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.45,
+     "DRAW": 0.27,
+     "AWAY": 0.28
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "default"
+   }
+  },
+  {
+   "id": "401882748",
+   "home": "Real Sociedad",
+   "away": "Osasuna",
+   "comp": "LaLiga",
+   "league": "esp.1",
+   "kickoff": 1798911000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.565,
+     "DRAW": 0.233,
+     "AWAY": 0.202
+    },
+    "GOALS": {
+     "OVER": 0.578,
+     "UNDER": 0.422
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401874986",
+   "home": "Monza",
+   "away": "AC Milan",
+   "comp": "Serie A",
+   "league": "ita.1",
+   "kickoff": 1798919100,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.211,
+     "DRAW": 0.252,
+     "AWAY": 0.537
+    },
+    "GOALS": {
+     "OVER": 0.529,
+     "UNDER": 0.471
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401882754",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "comp": "LaLiga",
+   "league": "esp.1",
+   "kickoff": 1798920000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.093,
+     "DRAW": 0.144,
+     "AWAY": 0.763
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401876363",
+   "home": "AS Monaco",
+   "away": "Nice",
+   "comp": "Ligue 1",
+   "league": "fra.1",
+   "kickoff": 1798920000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.487,
+     "DRAW": 0.255,
+     "AWAY": 0.258
+    },
+    "GOALS": {
+     "OVER": 0.552,
+     "UNDER": 0.448
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401876364",
+   "home": "Lorient",
+   "away": "AJ Auxerre",
+   "comp": "Ligue 1",
+   "league": "fra.1",
+   "kickoff": 1798920000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.545,
+     "DRAW": 0.256,
+     "AWAY": 0.199
+    },
+    "GOALS": {
+     "OVER": 0.481,
+     "UNDER": 0.519
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401876361",
+   "home": "Toulouse",
+   "away": "Angers",
+   "comp": "Ligue 1",
+   "league": "fra.1",
+   "kickoff": 1798920000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.627,
+     "DRAW": 0.209,
+     "AWAY": 0.164
+    },
+    "GOALS": {
+     "OVER": 0.589,
+     "UNDER": 0.411
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401876360",
+   "home": "Troyes",
+   "away": "Stade Rennais",
+   "comp": "Ligue 1",
+   "league": "fra.1",
+   "kickoff": 1798920000,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.27,
+     "DRAW": 0.252,
+     "AWAY": 0.478
+    },
+    "GOALS": {
+     "OVER": 0.586,
+     "UNDER": 0.414
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401885340",
+   "home": "Sporting CP",
+   "away": "Santa Clara",
+   "comp": "Primeira Liga",
+   "league": "por.1",
+   "kickoff": 1798921800,
    "probs": {
     "RESULT": {
      "HOME": 0.45,
