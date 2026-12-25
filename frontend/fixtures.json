@@ -1,5 +1,5 @@
 {
- "updated": 1798153164,
+ "updated": 1798179078,
  "matches": [
   {
    "id": "401878737",
@@ -159,8 +159,8 @@
      "AWAY": 0.308
     },
     "GOALS": {
-     "OVER": 0.547,
-     "UNDER": 0.453
+     "OVER": 0.551,
+     "UNDER": 0.449
     },
     "BTTS": {
      "YES": 0.52,
@@ -303,8 +303,8 @@
      "AWAY": 0.324
     },
     "GOALS": {
-     "OVER": 0.474,
-     "UNDER": 0.526
+     "OVER": 0.49,
+     "UNDER": 0.51
     },
     "BTTS": {
      "YES": 0.52,
@@ -327,8 +327,8 @@
      "AWAY": 0.195
     },
     "GOALS": {
-     "OVER": 0.551,
-     "UNDER": 0.449
+     "OVER": 0.569,
+     "UNDER": 0.431
     },
     "BTTS": {
      "YES": 0.52,
@@ -519,8 +519,8 @@
      "AWAY": 0.275
     },
     "GOALS": {
-     "OVER": 0.578,
-     "UNDER": 0.422
+     "OVER": 0.586,
+     "UNDER": 0.414
     },
     "BTTS": {
      "YES": 0.52,
@@ -2495,6 +2495,54 @@
      "NO": 0.48
     },
     "source": "default"
+   }
+  },
+  {
+   "id": "401882756",
+   "home": "Real Betis",
+   "away": "Alav\u00e9s",
+   "comp": "LaLiga",
+   "league": "esp.1",
+   "kickoff": 1799092800,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.569,
+     "DRAW": 0.228,
+     "AWAY": 0.203
+    },
+    "GOALS": {
+     "OVER": 0.578,
+     "UNDER": 0.422
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
+   }
+  },
+  {
+   "id": "401885400",
+   "home": "Estoril",
+   "away": "Maritimo",
+   "comp": "Primeira Liga",
+   "league": "por.1",
+   "kickoff": 1799093700,
+   "probs": {
+    "RESULT": {
+     "HOME": 0.457,
+     "DRAW": 0.272,
+     "AWAY": 0.272
+    },
+    "GOALS": {
+     "OVER": 0.52,
+     "UNDER": 0.48
+    },
+    "BTTS": {
+     "YES": 0.52,
+     "NO": 0.48
+    },
+    "source": "feed"
    }
   }
  ]
